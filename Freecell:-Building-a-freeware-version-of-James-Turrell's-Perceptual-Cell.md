@@ -1,6 +1,6 @@
-Building a freeware version of James Turrell's Perceptual Cell
+[James Turrell](https://jamesturrell.com/about/introduction/) is an artist who "has worked directly with light and space to create artworks that engage viewers with the limits and wonder of human perception."
 
-Turrell's creations are "[self-contained perception capsules](http://www.medienkunstnetz.de/works/perceptual-cell/)" designed to deliver programmed mixtures of light and sound. 
+Turrell's Perceptual Cells are "[self-contained perception capsules](http://www.medienkunstnetz.de/works/perceptual-cell/)" designed to deliver programmed mixtures of light and sound. 
 
 Turrell's Perceptual Cells are typically available (i) by private commission and (ii) in select public museums. Currently, to our knowledge, there is only one publicly accessible Perceptual Cell in the world, Turrell's Unseen Seen at the Museum of Old and New Art in Hobart, Tasmania. 
 
