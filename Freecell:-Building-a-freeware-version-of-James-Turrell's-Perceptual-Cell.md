@@ -1,6 +1,6 @@
 ### What is Freecell?
 
-Freecell is a project dedicated to building a freeware version of James Turrell's Perceptual Cell. Turrell's Perceptual Cells are self-contained experiences where a person places their body within the Cell, usually a large sphere, and is immersed in a bath of light and sound. (See pictures below)
+Freecell is a project dedicated to building a freeware version of James Turrell's Perceptual Cell. Turrell's Perceptual Cells are self-contained experiences where a person enters the Cell, usually a large sphere, and is immersed in a bath of light and sound. (See pictures below)
 
 Perceptual Cells are somewhat similar to float/sensory deprivation tanks. But where float tanks is designed to minimize all sense-perception by attempting to remove all external stimuli - removing all light, sound, taste, smell and touch, the Perceptual Cell places a person in a programmed perceptual environment, where the person is exposed to a carefully planned pattern of light and sound. And the other sense-perceptions, touch, taste, smell, are minimized. 
 
@@ -19,8 +19,16 @@ A description of Turrell's Light Reignfall: "..enclosed orb-like structure offer
 [[A description by Alla Gadassik](https://direct.mit.edu/leon/article/49/4/306/46108/Perceptual-Cells-James-Turrell-s-Vision-Machines)]: "a dim white glow illuminating the entire field of vision turns the dome into a metallic womb, until a saturated blue floods the space to transform it into a small private planetarium or simulated sky. the cell contracts only if one remembers how it appears from the outside, not as it is felt from the inside. the color fields begin to change, and then a strobe light fickers with variable rhythm throughout the transformations, so rapidly that I lose track of its actual tempo and cannot tell with certainty when and if it actually appears. ‘almost immediately my entire field of vision is filled with moving shapes and forms, many of them tinted with whatever hue fills the dome, but some of them appearing in a contrasting hue or eliding any clear association with an identifiable color ... the moving forms speed up, slow down, morph, blend, substitute one for another — I am watching what could only be described, somewhat inadequately, as a geometric abstract animated film that hovers in some indeterminate zone between my body and the dome’s architectural shell, between the perceptual cells of my organism and the technological frame that envelops them.'
 
 ### Freecell Project Goals:
+
+---Big Picture Goals---
 1. Improve access to this type of perceptual experience by lowering cost
 2. Encourage experimentation by sharing the software + research with the world so that a community can learn together and create+share new perceptual experiences. 
+
+---Specific To Do's---
+We are in the process of building a full project To Do list. There's lots of work to be done! We invite every motivated person to join the project. 
+
+### Discord Channel
+If you are interested in participating in this project, please join our Discord channel: TBD
 
 
 ![Unseen Seen](https://i.guim.co.uk/img/media/db50c3afe9547b09955a9fa57ca6a546f920caff/0_0_2048_1536/master/2048.jpg?width=620&quality=45&auto=format&fit=max&dpr=2&s=86709e5312412f5f0333eb97fda09969)
