@@ -27,6 +27,8 @@ A description of Turrell's Light Reignfall: "..enclosed orb-like structure offer
 ---Specific To Do's---
 We are in the process of building a full project To Do list. There's lots of work to be done! We invite every motivated person to join the project. 
 
+[Draft Project To Do List](https://github.com/christopher-camp/uglyventures/projects/1)
+
 ### Discord Channel
 If you are interested in participating in this project, please join our Discord channel: TBD
 
