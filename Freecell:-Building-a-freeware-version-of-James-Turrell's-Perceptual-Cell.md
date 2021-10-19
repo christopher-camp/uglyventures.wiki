@@ -2,15 +2,15 @@
 
 Freecell is a project dedicated to building a freeware version of James Turrell's Perceptual Cell. Turrell's Perceptual Cells are self-contained experiences where a person enters the Cell, usually a large sphere, and is immersed in a bath of light and sound. (See pictures below)
 
-Perceptual Cells are somewhat similar to float/sensory deprivation tanks. But where float tanks is designed to minimize all sense-perception by attempting to remove all external stimuli - removing all light, sound, taste, smell and touch, the Perceptual Cell places a person in a programmed perceptual environment, where the person is exposed to a carefully planned pattern of light and sound. And the other sense-perceptions, touch, taste, smell, are minimized. 
+Perceptual Cells are somewhat similar to float/sensory deprivation tanks. But where a float tank is designed to minimize all sense-perception by attempting to remove all external stimuli - removing all light, sound, taste, smell and touch - the Perceptual Cell places a person in a programmed perceptual environment, where the person is exposed to a carefully planned pattern of light and sound. And the other sense-perceptions, touch, taste, smell, are minimized. 
 
-The Freecell Project aims to create an open source version of Turrell's Perceptual Cell, where both the software and hardware/design blueprints are freely available to the public. The hope is that these perceptual experiences will become more accessible and that the open nature of their design will invite experimentation that will extend that range of experiences that can be facilitated. 
+The Freecell Project aims to create an open source version of Turrell's Perceptual Cell, where both the software and hardware/construction-design plans are freely available to the public. The hope is that these perceptual experiences will become more accessible and that the open nature of their design will invite experimentation and that experimentation will extend the range of experiences that can be facilitated. 
 
 ### Who is James Turrell and what is a Perceptual Cell?
 
 [James Turrell](https://jamesturrell.com/about/introduction/) is an artist who "has worked directly with light and space to create artworks that engage viewers with the limits and wonder of human perception." Turrell's [Perceptual Cells](https://jamesturrell.com/work/type/perceptual-cell) are "[self-contained perception capsules](http://www.medienkunstnetz.de/works/perceptual-cell/)" designed to deliver programmed mixtures of light and sound. And these light+sound baths are designed to induce a specific brain wave response in the participant. 
 
-Turrell's Perceptual Cells are typically available (i) by private commission and (ii) in select public museums. Currently, to our knowledge, there is only one publicly accessible Perceptual Cell in the world, Turrell's Unseen Seen at the Museum of Old and New Art in Hobart, Tasmania. 
+Turrell's Perceptual Cells are typically available (i) by private commission and (ii) in select public museums. Currently, to our knowledge, there is only one publicly accessible Perceptual Cell in the world, Turrell's Unseen Seen at the Museum of Old and New Art in Hobart, Tasmania. FWIW, due to covid-related travel restrictions, Unseen Seen is, as a practical matter, only accessible to citizens and residents of Tasmania, Australia and New Zealand.
 
 ### Perceptual Cell: Experiential Descriptions
 
