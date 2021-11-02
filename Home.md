@@ -1,6 +1,8 @@
 This is a container for creative experiments. It's public - anyone is welcome to join and make contributions.
 
-The operating premise amounts to this: 
-* Invest  attention 
-* Invite everyone
-* See what unfolds
+
+Projects:
+- [Psychedelic Insurance and Research Fund](https://github.com/christopher-camp/uglyventures/wiki/Psychedelic-Insurance-and-Research-Fund)
+- 
+
+Learn more about Ugly Ventures: 
