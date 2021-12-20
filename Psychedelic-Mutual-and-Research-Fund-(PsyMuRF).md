@@ -1,4 +1,4 @@
-### Psychedelic Insurance and Research Fund (PsyIRF /surf/)
+### Psychedelic Mutual and Research Fund (PsyMuRF)
 
 **What is PsyMuRF?**
 
